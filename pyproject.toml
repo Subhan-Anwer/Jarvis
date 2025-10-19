@@ -1,0 +1,12 @@
+[project]
+name = "jarvis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyaudio>=0.2.14",
+    "pyttsx3>=2.99",
+    "simple-chalk>=0.1.0",
+    "speechrecognition>=3.14.3",
+]
